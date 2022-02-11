@@ -6,23 +6,23 @@ Created by: Runran Li
 Document date: Feb. 10, 2022
 
 # Contents
-1.[Game Overview](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
+1.[Game Overview](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#1-game-overview)
 
-- [High Concept](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
+- [High Concept](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#table-of-contents)
 
-2.[Game Features](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
+2.[Game Features](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#table-of-contents)
 
-- [Unique Selling Point](https://github.com/RunranLi/Concept-Document/wiki/_new#21-unique-selling-point)
+- [Unique Selling Point](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#21-unique-selling-point)
 
-3.[Platform requirements](https://github.com/RunranLi/Concept-Document/wiki/_new#3platform-requirements)
+3.[Platform requirements](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#3platform-requirements)
 
-4.[Game Objectives](https://github.com/RunranLi/Concept-Document/wiki/_new#4game-objectives)
+4.[Game Objectives](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#4game-objectives)
 
-5.[Game Synopsis](https://github.com/RunranLi/Concept-Document/wiki/_new#5game-synopsis)
+5.[Game Synopsis](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#5game-synopsis)
 
-- [Story setting](https://github.com/RunranLi/Concept-Document/wiki/_new#51-story-setting)
+- [Story setting](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#51-story-setting)
 
-- [Player’s Role](https://github.com/RunranLi/Concept-Document/wiki/_new#52-players-role)
+- [Player’s Role](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#52-players-role)
 # 1. Game Overview
 TITLE: Five Card
 
