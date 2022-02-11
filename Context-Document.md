@@ -5,7 +5,7 @@ Created by: Runran Li
 
 Document date: Feb. 10, 2022
 
-# Table of Contents
+# Contents
 1.[Game Overview](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
 
 - [High Concept](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
