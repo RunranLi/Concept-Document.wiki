@@ -23,6 +23,8 @@ Document date: Feb. 10, 2022
 - [Story setting](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#51-story-setting)
 
 - [Player’s Role](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#52-players-role)
+
+6.Game Rules
 # 1. Game Overview
 TITLE: Five Card
 
@@ -58,6 +60,9 @@ The game is set in a huge casino where each player can play against different pl
 
 ## 5.2 Player’s Role
 Each player starts with the same level and can be upgraded after activating different achievements.
+
+# 6.Game Rules
+First, all players take five cards in the beginning. Then pick a card from the pile, put it on the bottom and tell everyone what the card is. This card is called “big card”. Game Mechanics: The rule of this game is that each player plays card every turn. After you play cards, you need to take more cards from pile, and keep your numbers of cards to five. Until the cards in the pile is empty. The “big card” is the biggest number in this game, and the other order of bigness is same as ordinary playing cards, like “3,4,5,6,7,8,9,10,J,Q,K,A,2,Joker”. When playing card, players can play a pair of cards and straight cards, and only need two cards to form a straight card. Four cards can make up a bomb and two Joker can also make up a bomb, “big card” bomb is the biggest.
 
 
 
