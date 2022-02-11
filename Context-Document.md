@@ -1,0 +1,63 @@
+# Cover Page
+Game title: Five card
+
+Created by: Runran Li
+
+Document date: Feb. 10, 2022
+
+# Table of Contents
+1.[Game Overview](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
+
+- [High Concept](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
+
+2.[Game Features](https://github.com/RunranLi/Concept-Document/wiki/_new#table-of-contents)
+
+- [Unique Selling Point](https://github.com/RunranLi/Concept-Document/wiki/_new#21-unique-selling-point)
+
+3.[Platform requirements](https://github.com/RunranLi/Concept-Document/wiki/_new#3platform-requirements)
+
+4.[Game Objectives](https://github.com/RunranLi/Concept-Document/wiki/_new#4game-objectives)
+
+5.[Game Synopsis](https://github.com/RunranLi/Concept-Document/wiki/_new#5game-synopsis)
+
+- [Story setting](https://github.com/RunranLi/Concept-Document/wiki/_new#51-story-setting)
+
+- [Player’s Role](https://github.com/RunranLi/Concept-Document/wiki/_new#52-players-role)
+# 1. Game Overview
+TITLE: Five Card
+
+GENRE: Card/Casual
+
+RATING: (E) ESRB
+
+TARGET: Casual gamers (aging from 8-10)
+
+## 1.1 High Concept
+Five Card is a player-versus-card game. The task of each player is to win the game to win the opponent's gold coins. Achievements can be unlocked after winning the game, and after winning a certain amount of gold coins, coupons can be exchanged for rich prizes.
+
+# 2.Game Features
+## 2.1 Unique Selling Point
+
+- Fun for all ages
+
+- Simple and easy to play
+
+- Can be played anywhere
+
+# 3.Platform requirements
+There is no platform requirements, people can play this game anywhere as long as having card.
+
+# 4.Game Objectives
+The goal of the game is to win the card game to become the strongest. Get the highest achievement and collect all the prizes.
+
+# 5.Game Synopsis
+Five card is a simple card puzzle game. Each player plays a gambler who wants to earn coins. Players need to compete with other players, and after winning the game, they can earn gold coins from other players. At the same time, achieve the achievement system of the game.
+
+## 5.1 Story setting
+The game is set in a huge casino where each player can play against different players.
+
+## 5.2 Player’s Role
+Each player starts with the same level and can be upgraded after activating different achievements.
+
+
+
