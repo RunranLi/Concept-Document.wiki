@@ -8,9 +8,9 @@ Document date: Feb. 10, 2022
 # Contents
 1.[Game Overview](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#1-game-overview)
 
-- [High Concept](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#table-of-contents)
+- [High Concept](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#11-high-concept)
 
-2.[Game Features](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#table-of-contents)
+2.[Game Features](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#2game-features)
 
 - [Unique Selling Point](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#21-unique-selling-point)
 
