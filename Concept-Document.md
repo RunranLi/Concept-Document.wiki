@@ -24,7 +24,7 @@ Document date: Feb. 10, 2022
 
 - [Player’s Role](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#52-players-role)
 
-6.Game Rules
+6.[Game Rules](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#6game-rules)
 # 1. Game Overview
 TITLE: Five Card
 
