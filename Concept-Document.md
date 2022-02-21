@@ -24,18 +24,19 @@ Document date: Feb. 10, 2022
 
 - [Player’s Role](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#52-players-role)
 
-6.[Game Rules](https://github.com/RunranLi/Concept-Document/wiki/Concept-Document#6game-rules)
 # 1. Game Overview
-TITLE: Five Card
+TITLE: The way forward
 
-GENRE: Card/Casual
+PLATFORM: PC Standalone
+
+GENRE: Role Play/Action clearance
 
 RATING: (E) ESRB
 
 TARGET: Casual gamers (aging from 8-10)
 
 ## 1.1 High Concept
-Five Card is a player-versus-card game. The task of each player is to win the game to win the opponent's gold coins. Achievements can be unlocked after winning the game, and after winning a certain amount of gold coins, coupons can be exchanged for rich prizes.
+The way forward is a game where the player needs to control the protagonist to jump on various platforms, avoid enemies, and finally reach a certain location for victory. Has a score settlement system. Players need to compete with other players for the highest score to get prizes.
 
 # 2.Game Features
 ## 2.1 Unique Selling Point
@@ -44,25 +45,21 @@ Five Card is a player-versus-card game. The task of each player is to win the ga
 
 - Simple and easy to play
 
-- Can be played anywhere
+- Can be multiplayer
 
 # 3.Platform requirements
-There is no platform requirements, people can play this game anywhere as long as having card.
+PC Standalone
 
 # 4.Game Objectives
-The goal of the game is to win the card game to become the strongest. Get the highest achievement and collect all the prizes.
+The goal of the game is to avoid obstacles from the front and get first. Obstacles will continue to accelerate, players need to persist until all other players are eliminated.
 
 # 5.Game Synopsis
-Five card is a simple card puzzle game. Each player plays a gambler who wants to earn coins. Players need to compete with other players, and after winning the game, they can earn gold coins from other players. At the same time, achieve the achievement system of the game.
+The way forward is an action game in which the player plays an explorer who is on the run. They found a huge trap in the ground and tried to escape from there, only one person can escape, so players need to persevere to the end to win.
 
 ## 5.1 Story setting
-The game is set in a huge casino where each player can play against different players.
+The game is set in an underground world with lava and jagged obstacles.
 
 ## 5.2 Player’s Role
-Each player starts with the same level and can be upgraded after activating different achievements.
-
-# 6.Game Rules
-First, all players take five cards in the beginning. Then pick a card from the pile, put it on the bottom and tell everyone what the card is. This card is called “big card”. Game Mechanics: The rule of this game is that each player plays card every turn. After you play cards, you need to take more cards from pile, and keep your numbers of cards to five. Until the cards in the pile is empty. The “big card” is the biggest number in this game, and the other order of bigness is same as ordinary playing cards, like “3,4,5,6,7,8,9,10,J,Q,K,A,2,Joker”. When playing card, players can play a pair of cards and straight cards, and only need two cards to form a straight card. Four cards can make up a bomb and two Joker can also make up a bomb, “big card” bomb is the biggest.
-
+Players will start the game on the same starting line with different players, and you need to avoid all obstacles to survive to the end.
 
 
